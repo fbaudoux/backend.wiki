@@ -1,4 +1,13 @@
-Welcome to the backend wiki!
+Developpement Backend
 
+Nous allons voir ensemble ce que l'on appelle le développement backend et en quoi il intervient dans le développement de sites Web dynamiques.
 
-<img width="118" alt="Capture d’écran 2024-11-07 à 15 20 57" src="https://github.com/user-attachments/assets/a870ed15-56bf-4e3b-87b3-e299a4af110f">
+Le backend gère toutes les opérations en arrière-plan qui permettent à une application ou à un site Web de répondre aux requêtes des utilisateurs.
+
+Les opérations d'arrière-plan ? 
+Oui , c'est à dire : 
+* la gestion des données ( et de la communication avec les bases de données )
+* la logique métier
+* l'authentification
+* les autorisations
+
