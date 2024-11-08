@@ -28,6 +28,38 @@ On constate que les données affichées dans l'autocomplete du site, nous ont é
 
 <img width="1343" alt="image" src="https://github.com/user-attachments/assets/4684cb57-7b4d-405d-a958-1ece156bd8fb">
 
+Le backend a géré lors de cet appel : 
+* la gestion des données ( et de la communication avec les bases de données ) => pour récupérer tous les articles qui correspondent 
+* la logique métier => pour les ordonner
+
+Nous n'étions pas identifié sur le site de la FNAC donc pas de gestion de l'identification et des autorisations ici, toutefois beaucoup d'informations peuvent être comprises en analysant cet appel.
+
+Commençons par fermer le détail de la réponse via la croix.
+
+<img width="769" alt="image" src="https://github.com/user-attachments/assets/f766c1b4-a052-43bf-a997-3960fbf44e69">
+
+Nous obtenons quelques informations générales sur l'appel : 
+<img width="1289" alt="image" src="https://github.com/user-attachments/assets/605afe90-5dad-42e9-a6c4-656314fd088b">
+
+Ce qui va nous intéresser dans un premier temps, c'est la colonne type. Ici la valeur de la colonne type vaut "Fetch"
+Dans les devs tools, nous sommes dans l'onglet nommé "Network" et nous voyons donc ici tous les appels faits sur le réseau.
+On voit d'ailleurs que l'on peut filtrer les appels par type et que les différents type proposés sont les suivants : 
+
+<img width="540" alt="image" src="https://github.com/user-attachments/assets/dc280ff0-407a-4f26-add9-cf5c66bb543e">
+
+On voit que le type "Fetch" qui nous intéresse, est aussi appelé XHR.
+
+XHR est l'acronyme de "XMLHttpRequest". Il s'agit d'une API (Application Programming Interface) intégrée dans les navigateurs web qui permet aux applications web de communiquer avec des serveurs en arrière-plan, sans avoir besoin de recharger la page web.
+
+Cela parle de communiquer avec un serveur, donc la programmation backend se fait sur les serveurs ? Oui , c'est même un synonyme, on parlera de programmation backend ou de programmation serveur, c'est la même chose. D'ailleurs le fait d'appeler le backend depuis une page Web s'appelle faire un appel serveur ou faire une requête vers le serveur.
+
+Mais alors pourquoi, il y a plein d'onglet permettant de filtrer les différents appels réseaux, ce ne sont pas tous les mêmes ? 
+Non , il y a des appels qui permettent au navigateur de télécharger des fichiers, c'est le cas des images,des feuilles de style ou encore des pages HTML. 
+Ceux sont bien des appels serveurs mais pour obtenir des ressources statiques qui sont généralement distribuées depuis un serveur Web.
+
+La programmation backend ne se fait pas sur un serveur Web ? Non ,la majeur partie du temps, il s'agit d'un serveur applicatif. Il existe toutefois des serveurs Web qui font aussi serveurs Applicatifs via des extensions.
+
+ 
 
 
 
