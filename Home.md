@@ -59,6 +59,8 @@ Ceux sont bien des appels serveurs mais pour obtenir des ressources statiques qu
 
 La programmation backend ne se fait pas sur un serveur Web ? Non ,la majeur partie du temps, il s'agit d'un serveur applicatif. Il existe toutefois des serveurs Web qui font aussi serveurs Applicatifs via des extensions.
 
+La programmation backend est dédiée aux sites Web ? Pas du tout, le backend peut être également appelé depuis une application mobile ou même depuis un logiciel installé sur un PC. Il est nécessaire que la partie qui appelle le backend sache comment s'y prendre pour dialoguer avec lui. En clair, le client doit connaître le protocole du backend. 
+
  
 
 
