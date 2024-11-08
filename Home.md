@@ -61,7 +61,7 @@ La programmation backend ne se fait pas sur un serveur Web ? Non ,la majeur part
 
 La programmation backend est dédiée aux sites Web ? Pas du tout, le backend peut être également appelé depuis une application mobile ou même depuis un logiciel installé sur un PC. Il est nécessaire que la partie qui appelle le backend sache comment s'y prendre pour dialoguer avec lui. En clair, le client doit connaître le protocole du backend.
 
-Le protocole ? Oui, pas exemple si le client et le serveur connaissent tous les deux le protocole HTTP , alors ils peuvent dialoguer via ce protocole. C'est le cas dans énormément d'applications aujourd'hui
+Le protocole ? Oui, pas exemple si le client et le serveur connaissent tous les deux le protocole HTTP , alors ils peuvent dialoguer via ce protocole. C'est le cas dans énormément d'applications aujourd'hui. Mais HTTP n'est pas le seul protocole existant, on pourrait aussi utiliser SOAP par exemple 
 
  
 
