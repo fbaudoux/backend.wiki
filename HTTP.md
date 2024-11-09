@@ -4,21 +4,18 @@ En effet tous les sites Web sont diffusés via un navigateur et ce dernier conna
 Avant même que la notion de programmation backend n'apparaissent, les premières version des navigateurs émettait des requetes HTTP et recevaient une réponse qui contenait une page HTML statique qui était affichée par le navigateur.
 C'etait donc déja le protocole HTTP.
 
-Fonctionnement de HTTP
-Modèle Client-Serveur :
+Dans l'utilisation de ce protocole, on distingue 2 rôles
 
 Client : Le client est généralement un navigateur web ou une application qui envoie des requêtes HTTP au serveur.
 Serveur : Le serveur est un programme qui écoute les requêtes HTTP, les traite et renvoie des réponses.
-Requête HTTP :
 
 Une requête HTTP est envoyée par le client au serveur pour demander une ressource ou effectuer une action.
 Une requête HTTP comprend plusieurs éléments :
-Méthode HTTP : Indique l'action à effectuer (GET, POST, PUT, DELETE, etc.).
-URL : L'adresse de la ressource demandée.
-Version HTTP : La version du protocole HTTP utilisée (HTTP/1.1, HTTP/2, etc.).
-En-têtes HTTP : Des paires clé-valeur qui fournissent des informations supplémentaires sur la requête (comme les cookies, le type de contenu, etc.).
-Corps de la requête : Contient les données envoyées au serveur (utilisé principalement avec les méthodes POST et PUT).
-Exemple de requête HTTP :
+* Méthode HTTP : Indique l'action à effectuer (GET, POST, PUT, DELETE, etc.).
+* URL : L'adresse de la ressource demandée.
+* Version HTTP : La version du protocole HTTP utilisée (HTTP/1.1, HTTP/2, etc.).
+* En-têtes HTTP : Des paires clé-valeur qui fournissent des informations supplémentaires sur la requête (comme les cookies, le type de contenu, etc.).
+* Corps de la requête : Contient les données envoyées au serveur (utilisé principalement avec les méthodes POST et PUT).
 
 
 GET /index.html HTTP/1.1
@@ -29,11 +26,11 @@ Réponse HTTP :
 
 Une réponse HTTP est envoyée par le serveur au client en réponse à une requête.
 Une réponse HTTP comprend plusieurs éléments :
-Version HTTP : La version du protocole HTTP utilisée.
-Code de statut : Un code numérique indiquant le résultat de la requête (200 OK, 404 Not Found, etc.).
-Message de statut : Une description textuelle du code de statut.
-En-têtes HTTP : Des paires clé-valeur qui fournissent des informations supplémentaires sur la réponse (comme le type de contenu, la longueur du contenu, etc.).
-Corps de la réponse : Contient les données renvoyées au client (comme le contenu HTML d'une page web).
+* Version HTTP : La version du protocole HTTP utilisée.
+* Code de statut : Un code numérique indiquant le résultat de la requête (200 OK, 404 Not Found, etc.).
+* Message de statut : Une description textuelle du code de statut.
+* En-têtes HTTP : Des paires clé-valeur qui fournissent des informations supplémentaires sur la réponse (comme le type de contenu, la longueur du contenu, etc.).
+* Corps de la réponse : Contient les données renvoyées au client (comme le contenu HTML d'une page web).
 Exemple de réponse HTTP :
 
 
