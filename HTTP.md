@@ -17,43 +17,9 @@ Une requête HTTP comprend plusieurs éléments :
 * En-têtes HTTP : Des paires clé-valeur qui fournissent des informations supplémentaires sur la requête (comme les cookies, le type de contenu, etc.).
 * Corps de la requête : Contient les données envoyées au serveur (utilisé principalement avec les méthodes POST et PUT).
 
-
-GET /index.html HTTP/1.1
-Host: www.example.com
-User-Agent: Mozilla/5.0
-Accept: text/html
-Réponse HTTP :
-
-
-
-Fonctionnement de HTTP
-Modèle Client-Serveur :
-
-Client : Le client est généralement un navigateur web ou une application qui envoie des requêtes HTTP au serveur.
-Serveur : Le serveur est un programme qui écoute les requêtes HTTP, les traite et renvoie des réponses.
-Requête HTTP :
-
-Une requête HTTP est envoyée par le client au serveur pour demander une ressource ou effectuer une action.
-Une requête HTTP comprend plusieurs éléments :
-Méthode HTTP : Indique l'action à effectuer (GET, POST, PUT, DELETE, etc.).
-URL : L'adresse de la ressource demandée.
-Version HTTP : La version du protocole HTTP utilisée (HTTP/1.1, HTTP/2, etc.).
-En-têtes HTTP : Des paires clé-valeur qui fournissent des informations supplémentaires sur la requête (comme les cookies, le type de contenu, etc.).
-Corps de la requête : Contient les données envoyées au serveur (utilisé principalement avec les méthodes POST et PUT).
 Exemple de requête HTTP :
 
 <img width="1708" alt="image" src="https://github.com/user-attachments/assets/ae08a264-0805-460a-bf32-343ff2c2a5da">
-
-
-
-Une réponse HTTP est envoyée par le serveur au client en réponse à une requête.
-Une réponse HTTP comprend plusieurs éléments :
-Version HTTP : La version du protocole HTTP utilisée.
-Code de statut : Un code numérique indiquant le résultat de la requête (200 OK, 404 Not Found, etc.).
-Message de statut : Une description textuelle du code de statut.
-En-têtes HTTP : Des paires clé-valeur qui fournissent des informations supplémentaires sur la réponse (comme le type de contenu, la longueur du contenu, etc.).
-Corps de la réponse : Contient les données renvoyées au client (comme le contenu HTML d'une page web).
-
 
 Une réponse HTTP est envoyée par le serveur au client en réponse à une requête.
 Une réponse HTTP comprend plusieurs éléments :
@@ -65,14 +31,7 @@ Une réponse HTTP comprend plusieurs éléments :
 Exemple de réponse HTTP :
 
 
-HTTP/1.1 200 OK
-Content-Type: text/html
-Content-Length: 137
 
-<html>
-<head><title>Example</title></head>
-<body><h1>Hello, world!</h1></body>
-</html>
 
 Méthodes HTTP courantes
 * GET : Utilisé pour récupérer des ressources du serveur. Les paramètres de la requête sont généralement inclus dans l'URL.
