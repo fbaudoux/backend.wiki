@@ -58,13 +58,13 @@ Codes de statut HTTP courants
 * 201 Created : La requête a réussi et une nouvelle ressource a été créée.
 * 204 No Content : La requête a réussi, mais il n'y a pas de contenu à renvoyer.
 * 301 Moved Permanently : La ressource a été déplacée de manière permanente à une nouvelle URL.
-302 Found : La ressource a été déplacée temporairement à une nouvelle URL.
-400 Bad Request : La requête est mal formée ou incorrecte.
-401 Unauthorized : L'authentification est requise pour accéder à la ressource.
-403 Forbidden : L'accès à la ressource est interdit.
-404 Not Found : La ressource demandée n'a pas été trouvée sur le serveur.
-500 Internal Server Error : Une erreur interne s'est produite sur le serveur.
-503 Service Unavailable : Le serveur est temporairement indisponible.
+* 302 Found : La ressource a été déplacée temporairement à une nouvelle URL.
+* 400 Bad Request : La requête est mal formée ou incorrecte.
+* 401 Unauthorized : L'authentification est requise pour accéder à la ressource.
+* 403 Forbidden : L'accès à la ressource est interdit.
+* 404 Not Found : La ressource demandée n'a pas été trouvée sur le serveur.
+* 500 Internal Server Error : Une erreur interne s'est produite sur le serveur.
+* 503 Service Unavailable : Le serveur est temporairement indisponible.
 
 
 
