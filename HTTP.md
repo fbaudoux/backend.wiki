@@ -42,19 +42,22 @@ Content-Length: 137
 <head><title>Example</title></head>
 <body><h1>Hello, world!</h1></body>
 </html>
+
 Méthodes HTTP courantes
-GET : Utilisé pour récupérer des ressources du serveur. Les paramètres de la requête sont généralement inclus dans l'URL.
-POST : Utilisé pour envoyer des données au serveur, souvent pour créer ou mettre à jour des ressources. Les données sont incluses dans le corps de la requête.
-PUT : Utilisé pour mettre à jour une ressource existante ou créer une nouvelle ressource si elle n'existe pas.
-DELETE : Utilisé pour supprimer une ressource sur le serveur.
-HEAD : Similaire à GET, mais le serveur ne renvoie que les en-têtes de la réponse, sans le corps.
-OPTIONS : Utilisé pour demander les méthodes HTTP supportées par une ressource.
-PATCH : Utilisé pour appliquer des modifications partielles à une ressource.
+* GET : Utilisé pour récupérer des ressources du serveur. Les paramètres de la requête sont généralement inclus dans l'URL.
+* POST : Utilisé pour envoyer des données au serveur, souvent pour créer ou mettre à jour des ressources. Les données sont incluses dans le corps de la requête.
+* PUT : Utilisé pour mettre à jour une ressource existante ou créer une nouvelle ressource si elle n'existe pas.
+* DELETE : Utilisé pour supprimer une ressource sur le serveur.
+* HEAD : Similaire à GET, mais le serveur ne renvoie que les en-têtes de la réponse, sans le corps.
+* OPTIONS : Utilisé pour demander les méthodes HTTP supportées par une ressource.
+* PATCH : Utilisé pour appliquer des modifications partielles à une ressource.
+
+
 Codes de statut HTTP courants
-200 OK : La requête a réussi.
-201 Created : La requête a réussi et une nouvelle ressource a été créée.
-204 No Content : La requête a réussi, mais il n'y a pas de contenu à renvoyer.
-301 Moved Permanently : La ressource a été déplacée de manière permanente à une nouvelle URL.
+* 200 OK : La requête a réussi.
+* 201 Created : La requête a réussi et une nouvelle ressource a été créée.
+* 204 No Content : La requête a réussi, mais il n'y a pas de contenu à renvoyer.
+* 301 Moved Permanently : La ressource a été déplacée de manière permanente à une nouvelle URL.
 302 Found : La ressource a été déplacée temporairement à une nouvelle URL.
 400 Bad Request : La requête est mal formée ou incorrecte.
 401 Unauthorized : L'authentification est requise pour accéder à la ressource.
