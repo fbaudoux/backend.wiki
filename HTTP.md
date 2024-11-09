@@ -30,7 +30,7 @@ Une réponse HTTP comprend plusieurs éléments :
 * Corps de la réponse : Contient les données renvoyées au client (comme le contenu HTML d'une page web).
 Exemple de réponse HTTP :
 
-
+<img width="1714" alt="image" src="https://github.com/user-attachments/assets/4e1bac3f-c2ed-407a-a47e-178ae7974ff8">
 
 
 Méthodes HTTP courantes
@@ -56,6 +56,7 @@ Codes de statut HTTP courants
 * 500 Internal Server Error : Une erreur interne s'est produite sur le serveur.
 * 503 Service Unavailable : Le serveur est temporairement indisponible.
 
-
+La barre d'adresse du navigateur effectue une requête GET.
+Cela permet d'accèder à une page mais également d'invoquer un backend
 
 
