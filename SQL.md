@@ -24,17 +24,17 @@ Les commandes DDL sont utilisées pour définir et gérer la structure de la bas
       Age INT,
       Department VARCHAR(50)
   );
-  ```sql
+  
 
 - **ALTER :** Modifie la structure d'une table existante.
   ```sql
   ALTER TABLE Employees ADD COLUMN Salary DECIMAL(10, 2);
-  ```sql
+  
 
 - **DROP :** Supprime une table ou une base de données.
   ```sql
   DROP TABLE Employees;
-  ```sql
+  
 
 ### 2. DML (Data Manipulation Language)
 
@@ -43,17 +43,17 @@ Les commandes DML sont utilisées pour manipuler les données dans la base de do
 - **INSERT :** Insère de nouvelles données dans une table.
   ```sql
   INSERT INTO Employees (ID, Name, Age, Department) VALUES (1, 'John Doe', 30, 'IT');
-  ```sql
+  
 
 - **UPDATE :** Met à jour les données existantes dans une table.
   ```sql
   UPDATE Employees SET Age = 31 WHERE ID = 1;
-  ```sql
+  
 
 - **DELETE :** Supprime des données d'une table.
   ```sql
   DELETE FROM Employees WHERE ID = 1;
-  ```sql
+  
 
 ### 3. DQL (Data Query Language)
 
@@ -62,7 +62,7 @@ Les commandes DQL sont utilisées pour interroger les données dans la base de d
 - **SELECT :** Récupère des données d'une ou plusieurs tables.
   ```sql
   SELECT * FROM Employees WHERE Department = 'IT';
-  ```sql
+  
 
 ### 4. DCL (Data Control Language)
 
@@ -71,7 +71,7 @@ Les commandes DCL sont utilisées pour contrôler l'accès aux données dans la 
 - **GRANT :** Accorde des privilèges à un utilisateur.
   ```sql
   GRANT SELECT, INSERT ON Employees TO user1;
-  ```sql
+  
 
 - **REVOKE :** Révoque des privilèges d'un utilisateur.
   ```sql
