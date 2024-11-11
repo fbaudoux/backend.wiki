@@ -14,7 +14,7 @@ Le code PHP est inséré dans des fichiers HTML en utilisant des balises spécia
 <?php
   // Votre code PHP ici
 ?>
-```php
+
 
 ### 2. Commentaires
 
@@ -27,7 +27,7 @@ Les commentaires en PHP peuvent être de deux types : les commentaires sur une s
    Commentaire sur
    plusieurs lignes
 */
-```php
+
 
 ### 3. Variables
 
@@ -39,7 +39,6 @@ Les variables en PHP commencent par le signe dollar (`$`) suivi du nom de la var
   $age = 30;
   echo "Nom : " . $nom . ", Âge : " . $age;
 ?>
-```php
 
 ### 4. Types de Données
 
@@ -53,7 +52,7 @@ PHP supporte plusieurs types de données, y compris les chaînes de caractères,
   $boolean = true;
   $array = array("apple", "banana", "cherry");
 ?>
-```php
+
 
 ### 5. Structures de Contrôle
 
@@ -71,7 +70,7 @@ Les structures conditionnelles permettent d'exécuter du code en fonction de cer
       echo "Vous êtes mineur.";
   }
 ?>
-```php
+
 
 #### b. Boucles
 
@@ -97,7 +96,6 @@ Les boucles permettent d'exécuter du code de manière répétitive.
       echo "Fruit : " . $fruit . "<br>";
   }
 ?>
-```php
 
 ### 6. Fonctions
 
@@ -111,7 +109,7 @@ Les fonctions permettent de regrouper du code réutilisable.
 
   echo greet("John");
 ?>
-```php
+
 
 ### 7. Tableaux
 
@@ -131,7 +129,7 @@ Les tableaux permettent de stocker plusieurs valeurs dans une seule variable.
   );
   echo $person["name"]; // Affiche "John Doe"
 ?>
-```php
+
 
 ## Conclusion
 
