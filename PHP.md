@@ -10,41 +10,42 @@ PHP (Hypertext Preprocessor) est un langage de script côté serveur largement u
 
 Le code PHP est inséré dans des fichiers HTML en utilisant des balises spéciales. Les balises les plus courantes sont `<?php` et `?>`.
 
-```php
+```
 <?php
   // Votre code PHP ici
 ?>
-
+```
 
 ### 2. Commentaires
 
 Les commentaires en PHP peuvent être de deux types : les commentaires sur une seule ligne et les commentaires sur plusieurs lignes.
 
-```php
+```
 // Commentaire sur une seule ligne
 
 /*
    Commentaire sur
    plusieurs lignes
 */
-
+```
 
 ### 3. Variables
 
 Les variables en PHP commencent par le signe dollar (`$`) suivi du nom de la variable.
 
-```php
+```
 <?php
   $nom = "John Doe";
   $age = 30;
   echo "Nom : " . $nom . ", Âge : " . $age;
 ?>
+```
 
 ### 4. Types de Données
 
 PHP supporte plusieurs types de données, y compris les chaînes de caractères, les nombres, les tableaux, les objets, etc.
 
-```php
+```
 <?php
   $string = "Hello, World!";
   $integer = 123;
@@ -52,7 +53,7 @@ PHP supporte plusieurs types de données, y compris les chaînes de caractères,
   $boolean = true;
   $array = array("apple", "banana", "cherry");
 ?>
-
+```
 
 ### 5. Structures de Contrôle
 
@@ -60,7 +61,7 @@ PHP supporte plusieurs types de données, y compris les chaînes de caractères,
 
 Les structures conditionnelles permettent d'exécuter du code en fonction de certaines conditions.
 
-```php
+```
 <?php
   $age = 20;
 
@@ -70,13 +71,13 @@ Les structures conditionnelles permettent d'exécuter du code en fonction de cer
       echo "Vous êtes mineur.";
   }
 ?>
-
+```
 
 #### b. Boucles
 
 Les boucles permettent d'exécuter du code de manière répétitive.
 
-```php
+```
 <?php
   // Boucle for
   for ($i = 0; $i < 5; $i++) {
@@ -96,12 +97,13 @@ Les boucles permettent d'exécuter du code de manière répétitive.
       echo "Fruit : " . $fruit . "<br>";
   }
 ?>
+```
 
 ### 6. Fonctions
 
 Les fonctions permettent de regrouper du code réutilisable.
 
-```php
+```
 <?php
   function greet($name) {
       return "Hello, " . $name . "!";
@@ -109,13 +111,13 @@ Les fonctions permettent de regrouper du code réutilisable.
 
   echo greet("John");
 ?>
-
+```
 
 ### 7. Tableaux
 
 Les tableaux permettent de stocker plusieurs valeurs dans une seule variable.
 
-```php
+```
 <?php
   // Tableau indexé
   $fruits = array("apple", "banana", "cherry");
@@ -129,7 +131,7 @@ Les tableaux permettent de stocker plusieurs valeurs dans une seule variable.
   );
   echo $person["name"]; // Affiche "John Doe"
 ?>
-
+```
 
 ## Conclusion
 
