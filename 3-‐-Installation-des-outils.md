@@ -29,6 +29,49 @@ Il y a également "Open Application Folder" qui ouvre le navigateur de fichier e
 <img width="750" alt="image" src="https://github.com/user-attachments/assets/43ae7fee-f2f5-4bfc-ac52-9f93082c91fe">
  
 
+Le répertoire qui va nous intéresser se nomme "htdocs". Le package XAMPP installe un serveur Apache et ce serveur distribue les fichiers qui se trouvent dans htdocs. 
+
+Nous pouvons donc créer dans le repertoire "htdocs" un répertoire "isme" qui sera notre répertoire de travail.
+
+<img width="740" alt="image" src="https://github.com/user-attachments/assets/d39b123e-d3da-4a96-b96c-59391605eb34">
+
+Dans ce répertoire de travail, nous pouvons créer un fichier hello.html qui affiche juste "Hello !"
+```
+<html>
+<body>
+ <h1>Hello !</h1>
+</body>
+</html>
+```
+
+Si on ouvre le navigateur sur l'URL http://localhost/isme/hello.html, on voit notre page s'afficher
+
+<img width="372" alt="image" src="https://github.com/user-attachments/assets/9a1266ef-dd30-4d4c-bd20-83a01c1419e1">
+
+Les plus observateurs auront remarqué qu'à la racine de "htdocs", on trouve un fichier "index.php"
+Cela voudrait il dire que le serveur Apache peut aussi délivrer des pages PHP ? 
+Oui, le package XAMPP vient avec un serveur Apache déja configuré avec les extensions permettant de développer des pages php.
+
+Dans notre répertoire "isme", nous pouvons créer un fichier hello.php qui contient 
+
+```
+<html>
+<body>
+ <h1>Hello ! <?php
+  <?php
+echo 'PHP version: ' . phpversion();
+  ?> 
+ </h1>
+</body>
+</html>
+```
+
+Si on ouvre le navigateur sur l'URL http://localhost/isme/hello.php, on voit notre page s'afficher et elle dispose d'une partie dynamique
+
+<img width="588" alt="image" src="https://github.com/user-attachments/assets/536c9b92-8332-414f-9b28-12126e412ddf">
+
+Nous avons désormais tout ce qu'il nous faut pour en apprendre un peu plus sur PHP
+ 
 
 
 
