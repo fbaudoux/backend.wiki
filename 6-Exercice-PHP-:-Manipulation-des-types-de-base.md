@@ -9,20 +9,20 @@ En PHP, les entiers sont des nombres entiers sans décimales. Vous pouvez décla
 ```
 <?php
 // Déclaration d'une variable entière
-\$a = 10;
-\$b = 5;
+$a = 10;
+$b = 5;
 
 // Addition
-\$sum = \$a + \$b;
+$sum = $a + $b;
 
 // Soustraction
-\$difference = \$a - \$b;
+$difference = $a - $b;
 
 // Multiplication
-\$product = \$a * \$b;
+$product = $a * $b;
 
 // Division
-\$quotient = \$a / \$b;
+$quotient = $a / $b;
 ?>
 ```
 
@@ -33,17 +33,17 @@ Les chaînes de caractères en PHP sont des séquences de caractères. Vous pouv
 ```
 <?php
 // Déclaration d'une variable chaîne
-\$name = "Alice";
-\$greeting = "Bonjour";
+$name = "Alice";
+$greeting = "Bonjour";
 
 // Concaténation
-\$message = \$greeting . " " . \$name . "!";
+$message = $greeting . " " . $name . "!";
 
 // Accéder à un caractère spécifique
-\$firstChar = \$name[0];
+$firstChar = $name[0];
 
 // Utilisation de fonctions de chaîne
-\$length = strlen(\$name);
+$length = strlen($name);
 ?>
 ```
 
@@ -54,16 +54,16 @@ PHP offre plusieurs fonctions pour manipuler les dates et les heures. Vous pouve
 ```
 <?php
 // Obtenir la date et l'heure actuelles
-\$currentDate = date("Y-m-d H:i:s");
+$currentDate = date("Y-m-d H:i:s");
 
 // Formater une date
-\$formattedDate = date("d/m/Y", strtotime("2023-10-01"));
+$formattedDate = date("d/m/Y", strtotime("2023-10-01"));
 
 // Calculer la différence entre deux dates
-\$date1 = strtotime("2023-10-01");
-\$date2 = strtotime("2023-10-10");
-\$difference = \$date2 - \$date1;
-\$daysDifference = floor(\$difference / (60 * 60 * 24));
+$date1 = strtotime("2023-10-01");
+$date2 = strtotime("2023-10-10");
+$difference = $date2 - $date1;
+$daysDifference = floor($difference / (60 * 60 * 24));
 ?>
 ```
 
