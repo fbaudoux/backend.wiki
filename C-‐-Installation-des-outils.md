@@ -57,7 +57,7 @@ Dans notre répertoire "isme", nous pouvons créer un fichier hello.php qui cont
 ```
 <html>
 <body>
- <h1>Hello ! <?php
+ <h1>Hello !
   <?php
 echo 'PHP version: ' . phpversion();
   ?> 
