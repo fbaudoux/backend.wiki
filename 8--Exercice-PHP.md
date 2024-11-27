@@ -3,7 +3,7 @@
 Désormais vous pouvez travailler avec plus d'autonomie.
 
 Ecrivez une page PHP à qui l'on passe 3 paramètres dans l'URL.
-Ces 3 paramètre sont : 
+Ces 3 paramètres sont : 
 * num1 un entier
 * num2 un entier
 * opération ,  une chaine de caractères parmi "ADDITION", "SOUSTRACTION", "MULTIPLICATION", "DIVISION"
@@ -11,4 +11,4 @@ Ces 3 paramètre sont :
 
 La page doit afficher "Le résultat de votre opération est " suivi du résultat.
 
-La récupération des paramètre et l'affichage du résultat se font directement au sein de la page, mais il est demandé que le calcul mathématique soit fait dans une fonction PHP
+La récupération des paramètres et l'affichage du résultat se font directement au sein de la page, mais il est demandé que le calcul mathématique soit fait dans une fonction PHP
