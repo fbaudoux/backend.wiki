@@ -1,4 +1,4 @@
-# Exemple d'appel asynchrone retournant une structure JSON
+# Exemple d'appel asynchrone GET retournant une structure JSON
 
 ## Appelant en JavaScript
 
